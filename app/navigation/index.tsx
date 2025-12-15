@@ -1,6 +1,9 @@
 import { createStackNavigator } from '@react-navigation/stack';
 import LoginScreen from '../screens/login/loginScreen';
 import OtpScreen from '../screens/login/otpScreen';
+import BasicInfo from '../screens/profile/basicInfo';
+import SportsInfo from '../screens/profile/sportsInfo';
+import FeedbackScreen from '../screens/feedback/feedbackScreen';
 
 const Stack = createStackNavigator();
 
@@ -15,8 +18,29 @@ const Navigation = () => {
         }}
       />
       <Stack.Screen
-        name="Otp"
+        name="OtpScreen"
         component={OtpScreen}
+        options={{
+          headerShown: false,
+        }}
+      />
+      <Stack.Screen
+        name="BasicInfo"
+        component={BasicInfo}
+        options={{
+          headerShown: false,
+        }}
+      />
+      <Stack.Screen
+        name="SportsInfo"
+        component={SportsInfo}
+        options={{
+          headerShown: false,
+        }}
+      />
+      <Stack.Screen
+        name="FeedbackScreen"
+        component={FeedbackScreen}
         options={{
           headerShown: false,
         }}
