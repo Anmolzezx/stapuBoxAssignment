@@ -4,6 +4,7 @@ import OtpScreen from '../screens/login/otpScreen';
 import BasicInfo from '../screens/profile/basicInfo';
 import SportsInfo from '../screens/profile/sportsInfo';
 import FeedbackScreen from '../screens/feedback/feedbackScreen';
+import SummaryScreen from '../screens/profile/summaryScreen';
 
 const Stack = createStackNavigator();
 
@@ -41,6 +42,13 @@ const Navigation = () => {
       <Stack.Screen
         name="FeedbackScreen"
         component={FeedbackScreen}
+        options={{
+          headerShown: false,
+        }}
+      />
+      <Stack.Screen
+        name="SummaryScreen"
+        component={SummaryScreen}
         options={{
           headerShown: false,
         }}
